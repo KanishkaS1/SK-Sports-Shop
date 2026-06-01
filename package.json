@@ -1,0 +1,15 @@
+{
+  "name": "sk-sports-shop",
+  "version": "1.0.0",
+  "description": "SK Sports Shop — static e-commerce SPA",
+  "scripts": {
+    "dev": "live-server --port=3000 --open=/index.html",
+    "start": "serve . --listen 3000"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
